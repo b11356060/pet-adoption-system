@@ -3,7 +3,6 @@
 收容所寵物認養平台。民眾以 Google 帳號登入、瀏覽寵物並線上申請認養；管理員在後台管理寵物資料、醫療紀錄與認養審核，系統也會自動處理逾期未領取與停權。
 
 > 團隊專題。**本人負責：資料庫建置與網頁實作（PHP / MySQL）**。需求規格書與系統圖由其他組員製作，系統架構由全組共同討論決定。
-> 組員：〔請填入組員姓名〕
 
 **技術**：PHP 8、MySQL（mysqli prepared statements）、Google Identity Services 登入、HTML / CSS
 
@@ -31,7 +30,6 @@
 | **已領養檔案庫** | |
 | ![已領養檔案庫](docs/screenshots/10-admin-pet-history.png) | |
 
-操作影片：〔請貼上 YouTube 連結〕
 
 ## 功能
 
