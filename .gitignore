@@ -1,0 +1,9 @@
+# 含資料庫帳密，不上傳
+config.php
+
+# 使用者上傳的寵物照片
+uploads/pets/*
+!uploads/pets/.gitkeep
+
+.DS_Store
+Thumbs.db
