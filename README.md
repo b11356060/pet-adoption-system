@@ -11,13 +11,25 @@
 
 > 系統曾部署於 InfinityFree 免費主機，目前主機已到期，以下為截圖與操作影片。
 
-| 首頁／寵物列表 | 寵物詳細資料 |
+### 民眾端
+
+| 首頁 | 待認養清單 |
 | --- | --- |
-| ![首頁](docs/screenshots/01-index.png) | ![寵物詳細](docs/screenshots/02-pet-detail.png) |
-| **認養申請** | **我的認養紀錄** |
-| ![認養申請](docs/screenshots/03-adopt-form.png) | ![我的認養](docs/screenshots/04-my-adoptions.png) |
-| **後台：認養審核** | **後台：醫療紀錄** |
-| ![認養審核](docs/screenshots/05-admin-adoption.png) | ![醫療紀錄](docs/screenshots/06-admin-medical.png) |
+| ![首頁](docs/screenshots/01-index.png) | ![待認養清單](docs/screenshots/02-pet-list.png) |
+| **寵物詳細資料** | **認養申請** |
+| ![寵物詳細資料](docs/screenshots/03-pet-detail.png) | ![認養申請](docs/screenshots/04-adopt-form.png) |
+| **我的認養進度** | |
+| ![我的認養進度](docs/screenshots/05-my-adoptions.png) | |
+
+### 管理後台
+
+| 後台首頁 | 寵物資料管理 |
+| --- | --- |
+| ![後台首頁](docs/screenshots/06-admin-dashboard.png) | ![寵物資料管理](docs/screenshots/07-admin-pet-manage.png) |
+| **認養申請審核** | **醫療與疫苗紀錄** |
+| ![認養申請審核](docs/screenshots/08-admin-adoption.png) | ![醫療紀錄](docs/screenshots/09-admin-medical.png) |
+| **已領養檔案庫** | |
+| ![已領養檔案庫](docs/screenshots/10-admin-pet-history.png) | |
 
 操作影片：〔請貼上 YouTube 連結〕
 
